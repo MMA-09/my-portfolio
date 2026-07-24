@@ -96,8 +96,7 @@ export const JOURNEY = {
     '4x Hackathon Wins',
     'Math Olympiad — Global Finalist',
     '100% National Merit Scholarship — full ride, 2yr IBDP',
-    'Centre of Excellence, Aviation — top 20 of 110',
-    'GW New Venture Semifinalist — Digital Startups',
+    'GW New Venture Semifinalist — top 10 of 200 teams',
   ],
 };
 
