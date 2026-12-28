@@ -1,22 +1,23 @@
 export const HERO = {
   kicker: 'MUSA AHMAD · BUILDER · FIRST-GEN',
   headline: ['Six years on a board.', ['A lifetime ', { accent: 'figuring things out.' }]],
-  body: "I'm applying for computer science. I've built apps and a hardware cane, and I started coding clubs for younger kids, mostly for people who don't get much access to this stuff.",
+  body: "I'm Musa, a high school student in Dubai applying for computer science. I like building things people actually use, and a lot of what I've made is for people who don't get much access to this kind of stuff.",
   scrollCue: 'SCROLL TO PLAY →',
   tapHint: 'TAP THE BOARD TO KICKFLIP',
 };
 
 export const ORIGIN = {
   mono: '// ORIGIN STORY',
-  headline: ['I learned early', 'that starting over', 'is a skill.'],
+  headline: ['Starting over', 'is something', 'I got good at.'],
   body:
-    "I'm first-generation and South Asian. Nobody in my family had been through this before, so I worked it out as I went. Skateboarding taught me the part that stuck. You fall in front of people and get up, and you don't wait for someone to spot you. I've skated for six years and I still do it that way.",
+    "I'm the first one in my family to go through the whole college thing, and nobody could really tell me how, so I figured it out as I went. Skateboarding helped. You wipe out in front of people and get back up, and nobody's coming to spot you. I've been doing that for six years and it's pretty much how I do everything else too.",
+
 };
 
 export const LEARNING = {
   mono: '// HOW I LEARN',
   headline: ['I DON’T WAIT', 'TO BE TAUGHT.'],
-  body: 'School gives me the basics. Anything past that I go find myself.',
+  body: 'Class covers the basics. The rest I pick up on my own, through online courses and a lot of trying things.',
   blocks: [
     { tag: '[HL × 4]', title: 'MATHEMATICS AA · PHYSICS · COMPUTER SCIENCE · BUSINESS' },
     { tag: '[SELF-TAUGHT]', title: 'UCSC C · KAGGLE PYTHON · edX · ARDUINO L1 TO L3' },
@@ -26,13 +27,13 @@ export const LEARNING = {
 
 export const BUILD = {
   mono: '// HOW I WORK',
-  headline: ['I LEARN A THING,', 'THEN I BUILD IT.'],
-  body: "If nobody uses it, I don't count it as done.",
+  headline: ['IF I WANT IT', 'TO EXIST,', 'I BUILD IT.'],
+  body: "I don't really count an idea until somebody's using it.",
   blocks: [
-    { tag: 'SOFTWARE', title: 'AlumnX, VeriBuy, AegisAtlas' },
-    { tag: 'HARDWARE', title: 'SonarStick, an Arduino cane valued around $400' },
-    { tag: 'SHIPPED', title: 'STIDAX internship: fixed 60+ crashes, got a return offer' },
-    { tag: 'CERTIFIED', title: 'Apple 9-week iOS and AI-assisted coding program' },
+    { tag: 'SOFTWARE', title: 'AlumnX, VeriBuy and AegisAtlas' },
+    { tag: 'HARDWARE', title: 'SonarStick, a smart cane I built on an Arduino' },
+    { tag: 'SHIPPED', title: 'STIDAX internship. Fixed 60+ crashes and got a return offer' },
+    { tag: 'CERTIFIED', title: 'Apple-certified 9-week iOS and AI coding program' },
   ],
 };
 
@@ -40,7 +41,7 @@ export const PROJECTS = [
   {
     key: 'proj-1',
     name: 'AlumnX',
-    description: "A site where students applying to college can message university mentors. You enter your intended major and goals, it connects you with someone, and you ask them what you need to know. I built it so getting advice doesn't depend on who your parents know.",
+    description: "College applicants can message university students and grads who've already been through it. You put in your major and what you're aiming for, and it points you to someone who fits. It has 100+ active users.",
     role: 'Founder · co-developer',
     tech: 'TypeScript · Next.js · Postgres',
     status: 'MVP · 100+ ACTIVE USERS · AI MATCHING NEXT',
@@ -49,7 +50,7 @@ export const PROJECTS = [
   {
     key: 'proj-2',
     name: 'VeriBuy',
-    description: 'Compares cosmetics prices across online shops. It pulls live prices through SerpAPI, ranks up to 40 results per search, and flags which retailers you can trust.',
+    description: 'A price comparison site for cosmetics. It pulls live prices from different shops through SerpAPI, ranks up to 40 results per search, and marks which sellers are reliable.',
     role: 'Co-founder · technical lead',
     tech: 'SerpAPI · real-time ranking',
     status: 'GWU NEW VENTURE SEMIFINALIST · TOP 10 / 200 · APPLIED YC',
@@ -58,7 +59,7 @@ export const PROJECTS = [
   {
     key: 'proj-3',
     name: 'AegisAtlas',
-    description: 'A map that logs strike times and coordinates, then shows how far each one was from you and from the nearest hospitals. Every strike is drawn with a 5 m radius.',
+    description: 'A map of strikes with the time and coordinates of each one, plus how far it was from you and from the nearest hospitals. Every strike gets a 5 m circle on the map.',
     role: 'Creator · full-stack developer',
     tech: 'React · MapLibre · Express · PostGIS',
     status: 'COMPLETE BUILD · AUTH, ADMIN & PROXIMITY',
@@ -67,7 +68,7 @@ export const PROJECTS = [
   {
     key: 'proj-4',
     name: 'RebootAE',
-    description: "Take a photo of a broken or unused device and it scores how easy it would be to repair and suggests other uses. There's a chatbot you can ask about the item. Five of us built it in two days.",
+    description: "You photograph something broken or unused and it tells you how fixable it is and what else you could do with it. There's a chatbot too, so you can ask about the item. Five of us built it in two days at a hackathon.",
     role: 'One of 5 founders',
     tech: 'Hackathon build · computer vision · chatbot',
     status: 'UNIVERSITY OF BIRMINGHAM DUBAI HACKATHON',
@@ -76,7 +77,7 @@ export const PROJECTS = [
   {
     key: 'proj-5',
     name: 'SonarStick',
-    description: 'A cane with an Arduino inside. It detects obstacles up to 2 m away. The closer one gets, the louder it beeps and the harder it vibrates. It was my grade 10 personal project.',
+    description: 'A cane with an Arduino and a sensor on it. It picks up obstacles within 2 m. The closer something gets, the louder it beeps and the harder it vibrates. It was my grade 10 project.',
     role: 'Creator · grade 10 personal project',
     tech: 'Arduino · ultrasonic sensing · haptic + audio',
     status: '~$400 COMMERCIAL VALUE · DONATED TO NON-PROFITS',
@@ -86,18 +87,18 @@ export const PROJECTS = [
 
 export const TOOLKIT = {
   mono: '// TOOLKIT',
-  headline: ['THE THINGS', 'I REACH FOR.'],
-  body: 'What I use most. I know some of it better than the rest.',
+  headline: ['WHAT I', 'ACTUALLY USE.'],
+  body: "Some of these I'm a lot better at than others.",
 };
 
 export const JOURNEY = {
   mono: '// THE JOURNEY',
-  headline: ['IT NEVER WENT', 'IN A STRAIGHT LINE.'],
-  body: 'Robotics and Python came first. Hackathons, an internship and two startups followed. The full list is next.',
+  headline: ['IT WASN’T', 'A STRAIGHT LINE.'],
+  body: "Robotics and Python came first. Then hackathons, an internship and two startups, with a few clubs along the way. It's all listed over the next few screens.",
   blocks: [
     {
       tag: 'SERVICE',
-      title: 'Founded Python Club, co-founded Math Club (grades 6 to 8) · TEDx speaker · wrote books on tech literacy · built sites for local businesses',
+      title: 'Started Python Club and Math Club for grades 6 to 8 · gave a TEDx talk · wrote books on tech literacy · built websites for local businesses',
     },
     {
       tag: 'LEADERSHIP',
@@ -121,7 +122,7 @@ export const JOURNEY = {
 export const RECORDS = {
   'rec-honors': {
     mono: '// THE RECORD · 01 · HONORS',
-    headline: ['THE FULL', 'HONORS LIST.'],
+    headline: ['ALL THE', 'AWARDS.'],
     items: [
       { tag: 'SCHOLARSHIP', title: 'GEMS Genius National Full-Ride', detail: 'IBDP 2025-26 and 2026-27 · 100% school fee waiver' },
       { tag: 'MATH', title: 'Math Olympiad Global Finalist', detail: 'Multiple years · Grand Final in Barcelona' },
@@ -136,7 +137,7 @@ export const RECORDS = {
   },
   'rec-academics': {
     mono: '// THE RECORD · 02 · ACADEMICS & RESEARCH',
-    headline: ['SCHOOL AND', 'RESEARCH.'],
+    headline: ['SCHOOL', 'AND RESEARCH.'],
     items: [
       { tag: 'IB DIPLOMA', title: '4 Higher Levels', detail: 'Computer Science · Physics · Mathematics AA · Business Management · English SL · Spanish SL · 2025 to 2027' },
       { tag: 'EXTENDED ESSAY', title: 'ML models for malicious URL detection', detail: 'Tested machine-learning models on traffic from a school network' },
@@ -145,14 +146,14 @@ export const RECORDS = {
       { tag: 'WRITING', title: 'CS articles on Medium', detail: 'On AI paradoxes · papers shared on LinkedIn and arXiv' },
       { tag: 'UCSC', title: 'C For Everyone: Programming Fundamentals', detail: 'University of California, Santa Cruz' },
       { tag: 'SELF-STUDY', title: 'Kaggle Python and edX CS programs', detail: 'Online courses outside the school curriculum' },
-      { tag: 'ROBO CLASSES', title: 'Arduino Levels 1 to 3', detail: 'Where the hardware side started' },
+      { tag: 'ROBO CLASSES', title: 'Arduino Levels 1 to 3', detail: 'My first hardware classes' },
       { tag: 'APPLE-CERTIFIED', title: '9-week iOS and AI-powered coding', detail: 'Swift and Xcode · built working apps' },
       { tag: 'FIRST MODEL', title: 'G9 glider regression', detail: 'Python + Matplotlib · about 70% accurate' },
     ],
   },
   'rec-service': {
     mono: '// THE RECORD · 03 · LEADERSHIP & SERVICE',
-    headline: ['CLUBS, TEAMS', 'AND SERVICE.'],
+    headline: ['CLUBS AND', 'TEAMS.'],
     items: [
       { tag: 'STUDENT LEADERSHIP', title: 'Deputy Head of House Committee', detail: 'Grades 10 and 11 · picked 1 of 8 from 70+ applicants · ran the school-wide ECA Fair' },
       { tag: 'TEDx', title: "Speaker and co-organizer, GIS's first TEDx", detail: '1 of 7 speakers from 50 applicants · "Digital Footprints" · ran AV and the YouTube channel' },
@@ -169,7 +170,7 @@ export const RECORDS = {
 
 export const CURRENT = {
   mono: '// CURRENT POSITION',
-  headline: ['STILL IN', 'PROGRESS.'],
+  headline: ['STILL', 'GOING.'],
   status: [
     { label: 'ROLE', value: 'STUDENT DEVELOPER' },
     { label: 'STATE', value: 'BUILDING · LEARNING · SHIPPING' },
@@ -177,13 +178,13 @@ export const CURRENT = {
     { label: 'FOCUS', value: 'SOFTWARE ENG · AI SYSTEMS · CYBERSECURITY' },
     { label: 'NEXT', value: 'APPLYING TO CS PROGRAMS' },
   ],
-  body: "This isn't a finished story. I'm still building, and this site is one of the things I'm working on.",
+  body: "I'm not done. I'm still building, and this site is one of the things I'm working on.",
 };
 
 export const FINAL = {
   mono: '// NEXT LINE',
   headline: ['WHAT’S THE', 'NEXT LINE?'],
-  body: 'I want a CS program that takes access seriously, and a place where I can keep building things after the semester ends.',
+  body: "I'm looking for a CS program that cares about access, and somewhere I can keep building once the semester's over.",
   links: [
     { label: 'Email', href: 'mailto:muhammadmusa.ahmad30@gmail.com' },
     { label: 'AlumnX Email', href: 'mailto:m.musa.ahmad@alumnx.net' },
