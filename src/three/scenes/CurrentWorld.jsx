@@ -1,9 +1,9 @@
 import { useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
 import WorldEnvironment from '../WorldEnvironment';
-import { KEYFRAMES } from '../../config/scenes';
+import { kfOf } from '../../config/scenes';
 
-const { worldZ, accent } = KEYFRAMES[9];
+const { worldZ, accent } = kfOf('current');
 
 export default function CurrentWorld() {
   const ref = useRef();

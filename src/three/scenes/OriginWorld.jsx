@@ -3,11 +3,11 @@ import { useFrame } from '@react-three/fiber';
 import { useScroll } from '@react-three/drei';
 import * as THREE from 'three';
 import WorldEnvironment from '../WorldEnvironment';
-import { CHAPTERS, KEYFRAMES, chapterLocalProgress } from '../../config/scenes';
+import { chapterOf, kfOf, chapterLocalProgress } from '../../config/scenes';
 import { lerp } from '../utils';
 
-const span = CHAPTERS[1].span;
-const { worldZ, accent } = KEYFRAMES[1];
+const span = chapterOf('origin').span;
+const { worldZ, accent } = kfOf('origin');
 const RADIUS = 0.9;
 const TRAVEL = 5.2;
 

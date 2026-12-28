@@ -12,11 +12,12 @@ import BuildWorld from './three/scenes/BuildWorld';
 import ProjectsWorld from './three/scenes/ProjectsWorld';
 import ToolkitWorld from './three/scenes/ToolkitWorld';
 import JourneyWorld from './three/scenes/JourneyWorld';
+import RecordWorld from './three/scenes/RecordWorld';
 import CurrentWorld from './three/scenes/CurrentWorld';
 import FinalWorld from './three/scenes/FinalWorld';
 import HUD from './hud/HUD';
 import ChapterOverlays from './content/ChapterOverlays';
-import { ASPHALT, PAGES } from './config/scenes';
+import { ASPHALT, PAGES, chapterOf } from './config/scenes';
 
 export default function App() {
   const [ready, setReady] = useState(false);
@@ -57,31 +58,40 @@ export default function App() {
           <CameraRig reducedMotion={reducedMotion} />
           <Lights />
           <Suspense fallback={null}>
-            <ChapterGate span={[0, 0]}>
+            <ChapterGate span={chapterOf('board').span}>
               <BoardWorld />
             </ChapterGate>
-            <ChapterGate span={[1, 1]}>
+            <ChapterGate span={chapterOf('origin').span}>
               <OriginWorld />
             </ChapterGate>
-            <ChapterGate span={[2, 2]}>
+            <ChapterGate span={chapterOf('learning').span}>
               <LearningWorld />
             </ChapterGate>
-            <ChapterGate span={[3, 3]}>
+            <ChapterGate span={chapterOf('build').span}>
               <BuildWorld />
             </ChapterGate>
-            <ChapterGate span={[4, 6]}>
+            <ChapterGate span={chapterOf('projects').span}>
               <ProjectsWorld />
             </ChapterGate>
-            <ChapterGate span={[7, 7]}>
+            <ChapterGate span={chapterOf('toolkit').span}>
               <ToolkitWorld />
             </ChapterGate>
-            <ChapterGate span={[8, 8]}>
+            <ChapterGate span={chapterOf('journey').span}>
               <JourneyWorld />
             </ChapterGate>
-            <ChapterGate span={[9, 9]}>
+            <ChapterGate span={chapterOf('rec-honors').span}>
+              <RecordWorld keyName="rec-honors" kind="medals" />
+            </ChapterGate>
+            <ChapterGate span={chapterOf('rec-academics').span}>
+              <RecordWorld keyName="rec-academics" kind="pages" />
+            </ChapterGate>
+            <ChapterGate span={chapterOf('rec-service').span}>
+              <RecordWorld keyName="rec-service" kind="people" />
+            </ChapterGate>
+            <ChapterGate span={chapterOf('current').span}>
               <CurrentWorld />
             </ChapterGate>
-            <ChapterGate span={[10, 10]}>
+            <ChapterGate span={chapterOf('final').span}>
               <FinalWorld />
             </ChapterGate>
           </Suspense>

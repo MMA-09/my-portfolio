@@ -3,10 +3,10 @@ import { useFrame } from '@react-three/fiber';
 import { useScroll, Html } from '@react-three/drei';
 import * as THREE from 'three';
 import WorldEnvironment from '../WorldEnvironment';
-import { CHAPTERS, KEYFRAMES, chapterLocalProgress } from '../../config/scenes';
+import { chapterOf, kfOf, chapterLocalProgress } from '../../config/scenes';
 
-const span = CHAPTERS[6].span;
-const { worldZ, accent } = KEYFRAMES[8];
+const span = chapterOf('journey').span;
+const { worldZ, accent } = kfOf('journey');
 
 const PHASES = ['ROBOTICS', 'PROGRAMMING', 'HACKATHONS', 'WEB DEV', 'INTERNSHIP', 'ENTREPRENEURSHIP', 'LEADERSHIP'];
 

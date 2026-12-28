@@ -1,14 +1,12 @@
 import { useChapterVisibility } from './useChapterVisibility';
 import Headline from './Headline';
-import { HERO, ORIGIN, LEARNING, BUILD, PROJECTS, TOOLKIT, JOURNEY, CURRENT, FINAL } from './sceneContent';
+import { HERO, ORIGIN, LEARNING, BUILD, PROJECTS, TOOLKIT, JOURNEY, RECORDS, CURRENT, FINAL } from './sceneContent';
+import { at, chapterOf, frameAt, TOTAL_FRAMES } from '../config/scenes';
 import './overlays.css';
 
-const PROJECT_SPANS = [
-  [4, 4],
-  [5, 5],
-  [6, 6],
-];
-const PROJECT_POS = ['pos-left-bottom', 'pos-bottom-center', 'pos-right-bottom'];
+const PROJECT_POS = ['pos-left-bottom', 'pos-bottom-center', 'pos-right-bottom', 'pos-left-bottom', 'pos-bottom-center'];
+const RECORD_ACCENT = { 'rec-honors': 'var(--lane)', 'rec-academics': 'var(--teal)', 'rec-service': 'var(--grip)' };
+const span = (id) => chapterOf(id).span;
 
 function Panel({ span, position, children, rise = 26 }) {
   const { visibility } = useChapterVisibility(span);
@@ -30,7 +28,7 @@ function Panel({ span, position, children, rise = 26 }) {
 export default function ChapterOverlays() {
   return (
     <>
-      <Panel span={[0, 0]} position="pos-bottom-center">
+      <Panel span={span('board')} position="pos-bottom-center">
         <div className="scene-mono">{HERO.kicker}</div>
         <Headline lines={HERO.headline} />
         <p className="scene-body">{HERO.body}</p>
@@ -40,7 +38,7 @@ export default function ChapterOverlays() {
         </div>
       </Panel>
 
-      <Panel span={[1, 1]} position="pos-left-center">
+      <Panel span={span('origin')} position="pos-left-center">
         <div className="scene-mono" style={{ color: 'var(--teal)' }}>
           {ORIGIN.mono}
         </div>
@@ -48,7 +46,7 @@ export default function ChapterOverlays() {
         <p className="scene-body">{ORIGIN.body}</p>
       </Panel>
 
-      <Panel span={[2, 2]} position="pos-right-center">
+      <Panel span={span('learning')} position="pos-right-center">
         <div className="scene-mono" style={{ color: 'var(--lane)' }}>
           {LEARNING.mono}
         </div>
@@ -64,7 +62,7 @@ export default function ChapterOverlays() {
         </div>
       </Panel>
 
-      <Panel span={[3, 3]} position="pos-left-center">
+      <Panel span={span('build')} position="pos-left-center">
         <div className="scene-mono">{BUILD.mono}</div>
         <Headline lines={BUILD.headline} />
         <p className="scene-body">{BUILD.body}</p>
@@ -81,9 +79,9 @@ export default function ChapterOverlays() {
       </Panel>
 
       {PROJECTS.map((p, i) => (
-        <Panel key={p.name} span={PROJECT_SPANS[i]} position={PROJECT_POS[i]}>
-          <div className="project-frame mono">{p.frame}</div>
-          <div className="project-number">{p.number}</div>
+        <Panel key={p.name} span={[at(p.key), at(p.key)]} position={PROJECT_POS[i]}>
+          <div className="project-frame mono">FRAME {frameAt(p.key)} / {TOTAL_FRAMES}</div>
+          <div className="project-number">{String(i + 1).padStart(2, '0')}</div>
           <div className="project-name">{p.name}</div>
           <p className="project-desc">{p.description}</p>
           <div className="project-meta">
@@ -105,7 +103,7 @@ export default function ChapterOverlays() {
         </Panel>
       ))}
 
-      <Panel span={[7, 7]} position="pos-top-center">
+      <Panel span={span('toolkit')} position="pos-top-center">
         <div className="scene-mono" style={{ color: 'var(--teal)' }}>
           {TOOLKIT.mono}
         </div>
@@ -113,7 +111,7 @@ export default function ChapterOverlays() {
         <p className="scene-body">{TOOLKIT.body}</p>
       </Panel>
 
-      <Panel span={[8, 8]} position="pos-top-center" rise={18}>
+      <Panel span={span('journey')} position="pos-top-center" rise={18}>
         <div className="scene-mono">{JOURNEY.mono}</div>
         <Headline lines={JOURNEY.headline} />
         <p className="scene-body">{JOURNEY.body}</p>
@@ -140,7 +138,35 @@ export default function ChapterOverlays() {
         </div>
       </Panel>
 
-      <Panel span={[9, 9]} position="pos-center">
+      {Object.entries(RECORDS).map(([id, r]) => (
+        <Panel key={id} span={span(id)} position="pos-wide" rise={20}>
+          <div className="scene-mono" style={{ color: RECORD_ACCENT[id] }}>
+            {r.mono}
+          </div>
+          <Headline lines={r.headline} className="record-headline" />
+          <div className="record-grid">
+            {r.items.map((it) => (
+              <div className="record-item" key={it.tag + it.title}>
+                <div className="record-tag" style={{ color: RECORD_ACCENT[id] }}>
+                  {it.tag}
+                </div>
+                <div className="record-title">{it.title}</div>
+                <div className="record-detail">
+                  {it.href ? (
+                    <a href={it.href} target="_blank" rel="noreferrer">
+                      {it.hrefLabel}
+                    </a>
+                  ) : (
+                    it.detail
+                  )}
+                </div>
+              </div>
+            ))}
+          </div>
+        </Panel>
+      ))}
+
+      <Panel span={span('current')} position="pos-center">
         <div className="scene-mono" style={{ color: 'var(--teal)' }}>
           {CURRENT.mono}
         </div>
@@ -156,7 +182,7 @@ export default function ChapterOverlays() {
         <p className="scene-body">{CURRENT.body}</p>
       </Panel>
 
-      <Panel span={[10, 10]} position="pos-bottom-center">
+      <Panel span={span('final')} position="pos-bottom-center">
         <div className="scene-mono">{FINAL.mono}</div>
         <Headline lines={FINAL.headline} />
         <p className="scene-body">{FINAL.body}</p>

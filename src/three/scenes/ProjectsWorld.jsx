@@ -2,9 +2,9 @@ import { useMemo, useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
 import WorldEnvironment from '../WorldEnvironment';
-import { KEYFRAMES } from '../../config/scenes';
+import { kfOf } from '../../config/scenes';
 
-const worldZ = KEYFRAMES[4].worldZ;
+const worldZ = kfOf('proj-1').worldZ;
 
 function NodeCluster({ x, color, satellites = 6, radius = 1.4 }) {
   const groupRef = useRef();
@@ -54,10 +54,12 @@ function NodeCluster({ x, color, satellites = 6, radius = 1.4 }) {
 export default function ProjectsWorld() {
   return (
     <group>
-      <WorldEnvironment worldZ={worldZ} color="#4fd1c5" particleCount={100} spread={[24, 6, 14]} floorY={-1.6} floorSize={[40, 20]} />
-      <NodeCluster x={-7} color="#4fd1c5" />
-      <NodeCluster x={0} color="#ffcc33" satellites={7} />
-      <NodeCluster x={7} color="#ff5a36" satellites={5} />
+      <WorldEnvironment worldZ={worldZ} color="#4fd1c5" particleCount={150} spread={[46, 6, 14]} floorY={-1.6} floorSize={[70, 20]} />
+      <NodeCluster x={-14} color="#4fd1c5" />
+      <NodeCluster x={-7} color="#ffcc33" satellites={7} />
+      <NodeCluster x={0} color="#ff5a36" satellites={5} />
+      <NodeCluster x={7} color="#6fb3ff" satellites={6} />
+      <NodeCluster x={14} color="#8fd7a3" satellites={8} />
     </group>
   );
 }

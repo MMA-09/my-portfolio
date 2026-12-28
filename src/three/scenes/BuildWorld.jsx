@@ -3,11 +3,11 @@ import { useFrame } from '@react-three/fiber';
 import { useScroll } from '@react-three/drei';
 import * as THREE from 'three';
 import WorldEnvironment from '../WorldEnvironment';
-import { CHAPTERS, KEYFRAMES, chapterLocalProgress } from '../../config/scenes';
+import { chapterOf, kfOf, chapterLocalProgress } from '../../config/scenes';
 import { smoothstep, lerp } from '../utils';
 
-const span = CHAPTERS[3].span;
-const { worldZ, accent } = KEYFRAMES[3];
+const span = chapterOf('build').span;
+const { worldZ, accent } = kfOf('build');
 
 const GRID = [6, 6, 1];
 const COUNT = GRID[0] * GRID[1] * GRID[2];

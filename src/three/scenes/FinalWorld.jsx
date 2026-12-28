@@ -1,8 +1,8 @@
 import WorldEnvironment from '../WorldEnvironment';
 import Skateboard from '../Skateboard';
-import { KEYFRAMES } from '../../config/scenes';
+import { kfOf } from '../../config/scenes';
 
-const { worldZ, accent } = KEYFRAMES[10];
+const { worldZ, accent } = kfOf('final');
 
 export default function FinalWorld() {
   return (

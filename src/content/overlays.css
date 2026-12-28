@@ -63,6 +63,78 @@
   width: 90vw;
 }
 
+.pos-wide {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) translateY(var(--rise));
+  text-align: left;
+  width: min(1060px, 92vw);
+}
+.record-headline {
+  font-size: clamp(26px, 3.6vw, 44px);
+}
+.record-grid {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px 12px;
+}
+.record-item {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 11px 13px 12px;
+  background: rgba(13, 15, 19, 0.66);
+  backdrop-filter: blur(6px);
+}
+.record-tag {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+.record-title {
+  font-size: 13.5px;
+  color: var(--concrete);
+  margin-top: 4px;
+  line-height: 1.3;
+}
+.record-detail {
+  font-size: 11.5px;
+  color: var(--concrete-dim);
+  margin-top: 4px;
+  line-height: 1.45;
+}
+.record-detail a {
+  pointer-events: auto;
+  border-bottom: 1px solid var(--grip);
+  text-decoration: none;
+}
+@media (max-width: 900px) {
+  .record-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+}
+@media (max-width: 640px) {
+  .pos-wide {
+    top: 52%;
+  }
+  .record-grid {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    margin-top: 14px;
+  }
+  .record-item {
+    padding: 7px 11px;
+  }
+  .record-title {
+    font-size: 12.5px;
+    margin-top: 2px;
+  }
+  .record-detail {
+    display: none;
+  }
+}
+
 .scene-mono {
   font-family: var(--mono);
   font-size: 12px;
@@ -126,7 +198,6 @@
   grid-template-columns: 1fr 1fr;
   gap: 10px;
   text-align: left;
-  pointer-events: auto;
 }
 .honor {
   border: 1px solid var(--line);

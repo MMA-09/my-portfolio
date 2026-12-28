@@ -1,9 +1,9 @@
 import { useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
 import WorldEnvironment from '../WorldEnvironment';
-import { KEYFRAMES } from '../../config/scenes';
+import { kfOf } from '../../config/scenes';
 
-const { worldZ, accent } = KEYFRAMES[2];
+const { worldZ, accent } = kfOf('learning');
 
 function WireShape({ geometry, position, speed = 0.2, color = accent, scale = 1 }) {
   const ref = useRef();

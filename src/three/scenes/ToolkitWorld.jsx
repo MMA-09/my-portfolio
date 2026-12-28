@@ -2,18 +2,21 @@ import { useMemo, useRef, useState } from 'react';
 import { useFrame } from '@react-three/fiber';
 import { Html } from '@react-three/drei';
 import WorldEnvironment from '../WorldEnvironment';
-import { KEYFRAMES } from '../../config/scenes';
+import { kfOf } from '../../config/scenes';
 
-const { worldZ, accent } = KEYFRAMES[7];
+const { worldZ, accent } = kfOf('toolkit');
 
 const TOOLS = [
   'JAVASCRIPT / TYPESCRIPT',
   'PYTHON',
+  'C',
   'REACT & NEXT.JS',
   'NODE.JS',
-  'POSTGRESQL',
+  'POSTGRESQL / POSTGIS',
   'SWIFT · IOS',
-  'ARDUINO / C',
+  'ARDUINO',
+  'MACHINE LEARNING',
+  'SERPAPI',
   'AI-ASSISTED DEV',
   'PRODUCT & UI',
 ];
