@@ -103,12 +103,25 @@ export default function ChapterOverlays() {
         </Panel>
       ))}
 
-      <Panel span={span('toolkit')} position="pos-top-center">
+      <Panel span={span('toolkit')} position="pos-wide" rise={20}>
         <div className="scene-mono" style={{ color: 'var(--teal)' }}>
           {TOOLKIT.mono}
         </div>
-        <Headline lines={TOOLKIT.headline} />
-        <p className="scene-body">{TOOLKIT.body}</p>
+        <Headline lines={TOOLKIT.headline} className="record-headline" />
+        <p className="scene-body" style={{ marginTop: 12 }}>
+          {TOOLKIT.body}
+        </p>
+        <div className="record-grid">
+          {TOOLKIT.items.map((it) => (
+            <div className="record-item" key={it.tag}>
+              <div className="record-tag" style={{ color: 'var(--teal)' }}>
+                {it.tag}
+              </div>
+              <div className="record-title">{it.title}</div>
+              <div className="record-detail">{it.detail}</div>
+            </div>
+          ))}
+        </div>
       </Panel>
 
       <Panel span={span('journey')} position="pos-top-center" rise={18}>

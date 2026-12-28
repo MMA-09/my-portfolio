@@ -88,6 +88,14 @@ export const TOOLKIT = {
   mono: '// TOOLKIT',
   headline: ['TECHNICAL', 'TOOLKIT.'],
   body: 'The languages and tools I use across my projects.',
+  items: [
+    { tag: 'LANGUAGES', title: 'Python · JavaScript · TypeScript · C · Swift', detail: 'Python since grades 7 and 8, C through UC Santa Cruz, Swift in the Apple-certified program' },
+    { tag: 'WEB', title: 'React · Next.js · Node.js · Express · HTML and CSS', detail: 'Learned React and component state at STIDAX. Used across AlumnX, AegisAtlas and this site' },
+    { tag: 'DATA AND MAPS', title: 'PostgreSQL · PostGIS · Prisma · MapLibre · SerpAPI', detail: 'Geospatial queries in AegisAtlas and live retailer pricing in VeriBuy' },
+    { tag: 'HARDWARE', title: 'Arduino · ultrasonic sensing · haptic and audio feedback', detail: 'The SonarStick cane, and robot programming as FLL lead coder' },
+    { tag: 'AI AND RESEARCH', title: 'Machine learning · Matplotlib · MCMC · AI-assisted development', detail: 'Malicious URL detection essay, Ising preprint and the G9 glider regression' },
+    { tag: 'WORKFLOW', title: 'Vercel · Cursor · PyCharm · Xcode · GitHub', detail: 'Picked up during the STIDAX internship and the Apple program' },
+  ],
 };
 
 export const JOURNEY = {
